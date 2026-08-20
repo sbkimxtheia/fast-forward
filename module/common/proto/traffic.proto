@@ -1,0 +1,15 @@
+syntax = "proto3";
+
+package traffic;
+
+
+message TrafficSnapshot {
+  int64 total_bytes = 1;
+  int64 total_packets = 2;
+  int32 speed_bytes_per_second = 3;
+}
+
+message TrafficRecord {
+  int64 total_bytes = 1;
+  int64 total_packets = 2;
+}

@@ -1,0 +1,18 @@
+syntax = "proto3";
+
+package ip;
+
+
+message IpInfo {
+  string country = 2;
+  string country_code = 3;
+  string region = 4;
+  string region_name = 5;
+  string city = 6;
+  string zip = 7;
+  float lat = 8;
+  float lon = 9;
+  string isp = 10;
+  string org = 11;
+  string as = 12;
+}

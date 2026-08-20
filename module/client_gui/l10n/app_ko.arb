@@ -1,0 +1,129 @@
+{
+  "@@locale": "ko",
+  "appTitle": "FastForward 클라이언트",
+
+  "clients": "클라이언트",
+
+  "trafficConnections": "이 터널이 중계하는 연결",
+  "trafficTunnelTotal": "이 터널이 중계한 모든 데이터",
+
+  "trafficDirectionHostToGuest": "서버에서 클라이언트로 중계한 데이터",
+  "trafficDirectionGuestToHost": "클라이언트에서 서버로 중계한 데이터",
+  "trafficBridgeTotal": "이 연결이 중계한 데이터",
+
+  "trafficTotal": "전송된 데이터 크기",
+  "trafficSpeed" : "데이터 전송 속도",
+
+
+
+  "addressForGuest": "접속 주소",
+
+
+  "serverConfiguration": "서버 설정",
+  "proxyServerAddress": "프록시 서버 주소",
+  "serverAddressHint": "예: 127.0.0.1",
+  "controlPort": "제어 포트",
+  "controlPortHint": "예: 10000",
+  "hostPort": "호스트 포트",
+  "hostPortHint": "예: 20000",
+  "localPort": "로컬 포트",
+  "localPortHint": "예: 25565",
+  "enterServerAddress": "서버 주소를 입력하세요.",
+  "invalidPortNumber": "{label}는 1~65535 범위의 숫자여야 합니다.",
+  "@invalidPortNumber": {
+    "description": "포트 번호 오류 메시지",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "제어 포트"
+      }
+    }
+  },
+  "detectedLocalServers": "감지된 로컬 서버",
+  "refresh": "새로고침",
+  "noGameServersDetected": "감지된 게임 서버 포트가 없습니다.",
+  "detectionFailed": "포트 검색 실패",
+  "processLabel": "프로세스",
+  "pidLabel": "PID",
+  "commandLabel": "명령어",
+  "idLabel": "ID",
+  "controlLabel": "제어",
+  "hostLabel": "호스트",
+  "guestLabel": "게스트",
+  "candidateLabel": "후보",
+  "reasonRuleMismatch": "규칙 불일치",
+  "reasonJavaMinecraftCommand": "java.exe + Minecraft 관련 커맨드라인",
+  "reasonJavaProcess": "java.exe 프로세스",
+  "reasonMinecraftDefaultPort": "기본 Minecraft Java 포트(25565)",
+  "reasonJavaDefaultMinecraftPort": "java.exe + 기본 Minecraft 포트(25565)",
+  "reasonProcessNameMatch": "프로세스명 일치: {processName}",
+  "@reasonProcessNameMatch": {
+    "placeholders": {
+      "processName": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonKnownPort": "알려진 {displayName} 포트({port})",
+  "@reasonKnownPort": {
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      },
+      "port": {
+        "type": "int"
+      }
+    }
+  },
+  "detailVerified": "세부 정보 확인 완료",
+  "detailFailed": "세부 정보 확인 실패",
+  "detailNotSupported": "후보 단계 (세부 확인 미지원)",
+  "detailFailedSummary": "세부 확인 실패",
+  "candidateStageSummary": "후보 단계",
+  "minecraftPingVerified": "Minecraft Server Ping 확인 완료",
+  "versionLabel": "버전",
+  "playersLabel": "플레이어",
+  "motdLabel": "MOTD",
+  "detailUnsupportedMessage": "이 게임 유형은 세부 확인을 지원하지 않습니다.",
+  "unknownError": "알 수 없는 오류",
+  "process": "프로세스",
+  "usePort": "이 포트 사용",
+  "connect": "연결",
+  "connecting": "연결 중...",
+  "addNewTunnel": "추가 터널 연결",
+  "connectionStarted": "서버 연결을 시작했습니다.",
+  "connectionFailed": "연결 실패",
+  "tunnelActive": "터널 활성",
+  "initializing": "초기화 중...",
+  "noActiveTunnels": "활성 터널이 없습니다.",
+  "activeTunnels": "활성 터널",
+  "tunnelNumber": "터널 #",
+  "clientEndpoint": "클라이언트",
+  "bridges": "브릿지",
+  "totalTraffic": "전체 트래픽",
+  "download": "다운로드",
+  "upload": "업로드",
+  "portDetectionResult": "{count}개의 서버 포트가 감지되었습니다.",
+  "@portDetectionResult": {
+    "description": "포트 감지 결과",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "portSetTo": "로컬 포트를 {port}로 설정했습니다.",
+  "@portSetTo": {
+    "description": "포트가 설정되었을 때의 메시지",
+    "placeholders": {
+      "port": {
+        "type": "int",
+        "example": "25565"
+      }
+    }
+  }
+}
+
+
+

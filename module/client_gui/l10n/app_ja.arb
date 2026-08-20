@@ -1,0 +1,111 @@
+{
+  "@@locale": "ja",
+  "appTitle": "FastForward クライアント",
+  "serverConfiguration": "サーバー設定",
+  "proxyServerAddress": "プロキシサーバーアドレス",
+  "serverAddressHint": "例: 127.0.0.1",
+  "controlPort": "制御ポート",
+  "controlPortHint": "例: 10000",
+  "hostPort": "ホストポート",
+  "hostPortHint": "例: 20000",
+  "localPort": "ローカルポート",
+  "localPortHint": "例: 25565",
+  "enterServerAddress": "サーバーアドレスを入力してください。",
+  "invalidPortNumber": "{label}は1～65535の範囲の数値である必要があります。",
+  "@invalidPortNumber": {
+    "description": "ポート番号エラーメッセージ",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "制御ポート"
+      }
+    }
+  },
+  "detectedLocalServers": "検出されたローカルサーバー",
+  "refresh": "更新",
+  "noGameServersDetected": "ゲームサーバーのポートが検出されませんでした。",
+  "detectionFailed": "検出に失敗しました",
+  "processLabel": "プロセス",
+  "pidLabel": "PID",
+  "commandLabel": "コマンド",
+  "idLabel": "ID",
+  "controlLabel": "制御",
+  "hostLabel": "ホスト",
+  "guestLabel": "ゲスト",
+  "candidateLabel": "候補",
+  "reasonRuleMismatch": "ルール不一致",
+  "reasonJavaMinecraftCommand": "java.exe + Minecraft 関連コマンドライン",
+  "reasonJavaProcess": "java.exe プロセス",
+  "reasonMinecraftDefaultPort": "デフォルト Minecraft Java ポート (25565)",
+  "reasonJavaDefaultMinecraftPort": "java.exe + デフォルト Minecraft ポート (25565)",
+  "reasonProcessNameMatch": "プロセス名一致: {processName}",
+  "@reasonProcessNameMatch": {
+    "placeholders": {
+      "processName": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonKnownPort": "既知の {displayName} ポート ({port})",
+  "@reasonKnownPort": {
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      },
+      "port": {
+        "type": "int"
+      }
+    }
+  },
+  "detailVerified": "詳細情報の確認完了",
+  "detailFailed": "詳細情報の確認失敗",
+  "detailNotSupported": "候補段階 (詳細確認未対応)",
+  "detailFailedSummary": "詳細確認失敗",
+  "candidateStageSummary": "候補段階",
+  "minecraftPingVerified": "Minecraft Server Ping 確認完了",
+  "versionLabel": "バージョン",
+  "playersLabel": "プレイヤー",
+  "motdLabel": "MOTD",
+  "detailUnsupportedMessage": "このゲーム種類は詳細確認をサポートしていません。",
+  "unknownError": "不明なエラー",
+  "process": "プロセス",
+  "usePort": "このポートを使用",
+  "connect": "接続",
+  "connecting": "接続中...",
+  "addNewTunnel": "新しいトンネルを追加",
+  "connectionStarted": "サーバーへの接続を開始しました。",
+  "connectionFailed": "接続失敗",
+  "tunnelActive": "トンネルアクティブ",
+  "initializing": "初期化中...",
+  "noActiveTunnels": "アクティブなトンネルがありません。",
+  "activeTunnels": "アクティブなトンネル",
+  "tunnelNumber": "トンネル #",
+  "clientEndpoint": "クライアント",
+  "bridges": "ブリッジ",
+  "totalTraffic": "トータルトラフィック",
+  "download": "ダウンロード",
+  "upload": "アップロード",
+  "portDetectionResult": "{count}個のサーバーポートが検出されました。",
+  "@portDetectionResult": {
+    "description": "ポート検出結果",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "portSetTo": "ローカルポートを{port}に設定しました。",
+  "@portSetTo": {
+    "description": "ポート設定時のメッセージ",
+    "placeholders": {
+      "port": {
+        "type": "int",
+        "example": "25565"
+      }
+    }
+  }
+}
+
+
+

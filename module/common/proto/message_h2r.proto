@@ -1,0 +1,46 @@
+syntax = "proto3";
+
+package message_h2r;
+
+import "tunnel.proto";
+
+message H2RControlSocketVerifyPacket {
+  string client = 1;
+  string session_key = 2;
+  string password = 3;
+}
+
+
+message H2RHostSocketVerifyPacket{
+  string paring_code = 1;
+  tunnel.ProtocolType protocol_type = 2;
+  int32  bridge_id = 3;
+}
+
+
+message H2RTunnelControlMessage {
+  string client = 1;
+  string session_key = 2;
+  string password = 3;
+  string key = 4;
+  oneof payload {
+    TunnelBridgeStopPayload tunnel_bridge_stop = 8;
+    TunnelStopPayload tunnel_stop = 9;
+    TunnelSecurityConfigUpdatePayload tunnel_security_config_update = 10;
+  }
+}
+
+message TunnelStopPayload {
+}
+
+message TunnelBridgeStopPayload {
+  int32 bridge_id = 1;
+  bool ban_host_also = 2;
+}
+
+message TunnelSecurityConfigUpdatePayload {
+  string key = 1;
+  tunnel.TunnelSecurityConfig config = 2;
+}
+
+

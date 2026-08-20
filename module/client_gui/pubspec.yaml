@@ -1,0 +1,57 @@
+name: ff_client_gui
+description: "A new Flutter project."
+# The following line prevents the package from being accidentally published to
+# pub.dev using `flutter pub publish`. This is preferred for private packages.
+publish_to: 'none' # Remove this line if you wish to publish to pub.dev
+
+version: 1.0.0+1
+resolution: workspace
+environment:
+  sdk: ^3.9.2
+
+# Dependencies specify other packages that your package needs in order to work.
+# To automatically upgrade your package dependencies to the latest versions
+# consider running `flutter pub upgrade --major-versions`. Alternatively,
+# dependencies can be manually updated by changing the version numbers below to
+# the latest version available on pub.dev. To see which dependencies have newer
+# versions available, run `flutter pub outdated`.
+dependencies:
+  # workspace
+  ff_common: any
+  ff_common_widget: any
+  # flutter
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  # others
+  flutter_local_notifications: ^20.1.0
+  flutter_localizations:
+    sdk: flutter
+  intl: any
+  http: ^1.6.0
+  uuid: ^4.5.3
+  mutex: ^3.1.0
+  json_annotation: ^4.11.0
+  package_info_plus: ^9.0.0
+  url_launcher: ^6.3.2
+  fl_chart: ^1.2.0
+  flutter_map: ^8.3.0
+  latlong2: ^0.9.1
+
+dev_dependencies:
+  # flutter
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  # others
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+
+flutter:
+  generate: true
+  uses-material-design: true
+  assets:
+    - asset/icon.png
+    - asset/server_kind/minecraft.png
+    - asset/server_kind/palworld.png
+

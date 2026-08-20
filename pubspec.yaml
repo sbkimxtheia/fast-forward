@@ -1,0 +1,10 @@
+name: fast_forward
+
+environment:
+  sdk: ^3.9.2
+
+workspace:
+  - module/common
+  - module/common_widget
+  - module/relay
+  - module/client_gui

@@ -1,0 +1,16 @@
+name: ff_common
+resolution: workspace
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  protobuf: ^5.0.0
+  json_annotation: ^4.11.0
+  http: ^1.6.0
+  fixnum: ^1.1.1
+
+dev_dependencies:
+  build_runner: ^2.4.13
+  json_serializable: ^6.8.0
+

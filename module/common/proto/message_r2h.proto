@@ -1,0 +1,57 @@
+syntax = "proto3";
+
+package message_r2h;
+
+import "address.proto";
+import "tunnel.proto";
+
+message R2HHostSocketVerifiedPacket{
+  int32 bridge_id = 1;
+}
+
+message R2HControlSocketVerifiedPayload {
+  uint32 control_port = 1;
+  uint32 host_port = 2;
+  uint32 guest_port = 3;
+  tunnel.TunnelStatusSnapshot status_snapshot = 5;
+  tunnel.TunnelSecurityConfig security_config = 6;
+}
+
+message R2HControlMessage {
+  oneof payload {
+    TunnelStatusSyncPayload tunnel_status_sync = 5;
+    TunnelSecurityConfigUpdatedPayload tunnel_security_config_updated = 8;
+    NewGuestSocketPayload new_guest_socket = 9;
+    NewConnectionRejectedPayload new_connection_rejected = 10;
+  }
+}
+
+message TunnelSecurityConfigUpdatedPayload {
+  string key = 1;
+  tunnel.TunnelSecurityConfig config = 2;
+}
+
+message NewGuestSocketPayload {
+  string pairing_code = 1;
+  tunnel.ProtocolType protocol_type = 2;
+  address.Address remote_address = 3;
+  int32 bridgeId = 4;
+}
+
+message TunnelStatusSyncPayload {
+  string key = 1;
+  tunnel.TunnelStatusSnapshot status = 2;
+}
+
+message NewConnectionRejectedPayload {
+  address.Address remote_address = 1;
+  NewConnectionRejectionReason reason = 2;
+  uint64 timestamp = 3;
+}
+
+enum NewConnectionRejectionReason {
+  BLACKLISTED = 0;
+  NOT_WHITELISTED = 1;
+  UNSUPPORTED_PROTOCOL = 2;
+  UNKNOWN = 3;
+}

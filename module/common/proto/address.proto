@@ -1,0 +1,9 @@
+syntax = "proto3";
+
+package address;
+
+
+message Address {
+    string host = 1;
+    uint32 port = 2;
+}

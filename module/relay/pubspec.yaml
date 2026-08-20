@@ -1,0 +1,16 @@
+name: ff_relay
+resolution: workspace
+
+environment:
+  sdk: ^3.9.2
+
+dependencies:
+  ff_common: any
+  mutex: ^3.1.0
+  http: ^1.6.0
+  shelf: ^1.4.2
+  shelf_proxy: ^1.0.5
+  shelf_router: ^1.1.4
+  shelf_router_generator: ^1.1.4
+  uuid: ^4.5.3
+  fixnum: ^1.1.1

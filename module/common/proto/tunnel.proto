@@ -1,0 +1,143 @@
+syntax = "proto3";
+
+import "traffic.proto";
+import "address.proto";
+
+package tunnel;
+
+enum ProtocolType {
+  TCP = 0;
+  UDP = 1;
+}
+
+enum BridgeExitReason {
+  HOST_DISCONNECTED = 0;
+  GUEST_DISCONNECTED = 1;
+  BRIDGE_ERROR = 2;
+  TUNNEL_CLOSED = 3;
+  UDP_IDLE_TIMEOUT = 4;
+  HOST_MANUAL = 5;
+}
+
+// Bridge
+
+message BridgeExitData {
+  int64 timestamp = 1;
+  BridgeExitReason reason = 2;
+}
+
+message BridgeSnapshot {
+  int32 id = 1;
+  int64 start_time = 2;
+  ProtocolType protocol_type = 3;
+  optional BridgeExitData exit_data = 4;
+  address.Address host_endpoint = 8;
+  address.Address guest_endpoint = 9;
+  traffic.TrafficSnapshot host_to_guest_traffic = 10;
+  traffic.TrafficSnapshot guest_to_host_traffic = 11;
+}
+
+// Tunnel Traffic Record
+
+message TunnelTrafficRecord {
+  repeated TunnelTrafficPeriodRecord records = 1;
+}
+
+message TunnelTrafficPeriodRecord {
+  int32 period_index = 1;
+  int64 start_time = 2;
+  int64 end_time = 3;
+
+  traffic.TrafficRecord relay_to_host_traffic = 10;
+  traffic.TrafficRecord host_to_relay_traffic = 11;
+  repeated BridgeTrafficRecord bridge_traffic_records = 14;
+}
+
+message BridgeTrafficRecord {
+
+  int32 id = 2; // bridge id
+  address.Address guest_endpoint = 3;
+
+  optional int64 start_time = 4;
+  optional int64 end_time = 5;
+
+  traffic.TrafficRecord host_to_guest_traffic = 10;
+  traffic.TrafficRecord guest_to_host_traffic = 11;
+}
+
+
+
+
+// Tunnel Traffic Snapshot
+
+message TunnelStatusSnapshot {
+  int64 timestamp = 5;
+  optional address.Address control_client_endpoint = 7;
+  traffic.TrafficSnapshot relay_to_host_traffic = 8;
+  traffic.TrafficSnapshot host_to_relay_traffic = 9;
+  repeated BridgeSnapshot bridges = 10;
+  repeated BridgeSnapshot inactive_bridges = 11;
+  optional TunnelEndData end_data = 20;
+}
+
+message TunnelEndData {
+  int64 timestamp = 1;
+  string reason = 2;
+  bool disposing = 3;
+}
+
+message TunnelSummary {
+  string key = 1;
+  int32 id = 2;
+  int64 create_time = 3;
+  int32 guest_port = 12;
+  bool has_custom_data = 13;
+  traffic.TrafficSnapshot relay_to_host_traffic = 20;
+  traffic.TrafficSnapshot host_to_relay_traffic = 21;
+  repeated BridgeSnapshot bridges = 30;
+  optional TunnelEndData end_data = 40;
+}
+
+message TunnelSummaryList{
+  repeated TunnelSummary tunnels = 1;
+}
+
+message TunnelInfoList {
+  repeated TunnelInfo tunnels = 1;
+}
+
+message TunnelInfo {
+  string key = 1;
+  int32 id = 2;
+  int64 create_time = 3;
+  string password = 4;
+
+  string callback_address = 5;
+  string callback_token = 6;
+
+  string host_address = 8;
+
+  int32 control_port = 10;
+  int32 host_port = 11;
+  int32 guest_port = 12;
+
+  optional string custom_data = 13;
+
+  repeated ProtocolType protocol_types = 14;
+
+  TunnelStatusSnapshot status_snapshot = 20;
+  TunnelTrafficRecord traffic_record = 21;
+
+  optional TunnelEndData end_data = 30;
+}
+
+
+// Tunnel Security Config
+
+message TunnelSecurityConfig {
+  bool block_simultaneous_same_host = 1;
+  bool allow_whitelist_only = 2;
+
+  repeated string whitelist = 10;
+  repeated string blacklist = 11;
+}

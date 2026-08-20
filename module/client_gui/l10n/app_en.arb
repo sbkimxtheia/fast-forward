@@ -1,0 +1,111 @@
+{
+  "@@locale": "en",
+  "appTitle": "FastForward Client",
+  "serverConfiguration": "Server Configuration",
+  "proxyServerAddress": "Proxy Server Address",
+  "serverAddressHint": "e.g., 127.0.0.1",
+  "controlPort": "Control Port",
+  "controlPortHint": "e.g., 10000",
+  "hostPort": "Host Port",
+  "hostPortHint": "e.g., 20000",
+  "localPort": "Local Port",
+  "localPortHint": "e.g., 25565",
+  "enterServerAddress": "Please enter server address.",
+  "invalidPortNumber": "{label} must be a number between 1 and 65535.",
+  "@invalidPortNumber": {
+    "description": "Error message for invalid port number",
+    "placeholders": {
+      "label": {
+        "type": "String",
+        "example": "Control Port"
+      }
+    }
+  },
+  "detectedLocalServers": "Detected Local Servers",
+  "refresh": "Refresh",
+  "noGameServersDetected": "No game server ports detected.",
+  "detectionFailed": "Detection failed",
+  "processLabel": "Process",
+  "pidLabel": "PID",
+  "commandLabel": "Command",
+  "idLabel": "ID",
+  "controlLabel": "Control",
+  "hostLabel": "Host",
+  "guestLabel": "Guest",
+  "candidateLabel": "Candidate",
+  "reasonRuleMismatch": "Rule mismatch",
+  "reasonJavaMinecraftCommand": "java.exe + Minecraft-related command line",
+  "reasonJavaProcess": "java.exe process",
+  "reasonMinecraftDefaultPort": "Default Minecraft Java port (25565)",
+  "reasonJavaDefaultMinecraftPort": "java.exe + default Minecraft port (25565)",
+  "reasonProcessNameMatch": "Matched process name: {processName}",
+  "@reasonProcessNameMatch": {
+    "placeholders": {
+      "processName": {
+        "type": "String"
+      }
+    }
+  },
+  "reasonKnownPort": "Known {displayName} port ({port})",
+  "@reasonKnownPort": {
+    "placeholders": {
+      "displayName": {
+        "type": "String"
+      },
+      "port": {
+        "type": "int"
+      }
+    }
+  },
+  "detailVerified": "Detailed verification completed",
+  "detailFailed": "Detailed verification failed",
+  "detailNotSupported": "Candidate stage (details unsupported)",
+  "detailFailedSummary": "Detail verification failed",
+  "candidateStageSummary": "Candidate stage",
+  "minecraftPingVerified": "Minecraft Server Ping verified",
+  "versionLabel": "Version",
+  "playersLabel": "Players",
+  "motdLabel": "MOTD",
+  "detailUnsupportedMessage": "This game type does not support detail verification.",
+  "unknownError": "Unknown error",
+  "process": "Process",
+  "usePort": "Use Port",
+  "connect": "Connect",
+  "connecting": "Connecting...",
+  "addNewTunnel": "Add New Tunnel",
+  "connectionStarted": "Started connecting to server.",
+  "connectionFailed": "Connection failed",
+  "tunnelActive": "Tunnel Active",
+  "initializing": "Initializing...",
+  "noActiveTunnels": "No active tunnels.",
+  "activeTunnels": "Active Tunnels",
+  "tunnelNumber": "Tunnel #",
+  "clientEndpoint": "Client",
+  "bridges": "Bridges",
+  "totalTraffic": "Total Traffic",
+  "download": "Download",
+  "upload": "Upload",
+  "portDetectionResult": "{count} server port(s) detected.",
+  "@portDetectionResult": {
+    "description": "Result of port detection",
+    "placeholders": {
+      "count": {
+        "type": "int",
+        "example": "1"
+      }
+    }
+  },
+  "portSetTo": "Set local port to {port}.",
+  "@portSetTo": {
+    "description": "Message when port is set",
+    "placeholders": {
+      "port": {
+        "type": "int",
+        "example": "25565"
+      }
+    }
+  }
+}
+
+
+
